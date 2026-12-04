@@ -1,29 +1,29 @@
 class Neyino < Formula
   desc "The AI coding agent built for the terminal"
   homepage "https://neyino.com"
-  version "0.3.5"
+  version "0.7.0"
   license "MIT"
   depends_on "ripgrep"
 
   on_macos do
     on_arm do
-      url "https://neyino.com/dl/0.3.5/neyino-darwin-arm64"
-      sha256 "96153868426a63eb35f0f51923e6394cb11aca1b3d37a6c6cf862e5eb7cea4b3"
+      url "https://neyino.com/dl/0.7.0/neyino-darwin-arm64"
+      sha256 "9be597ec377d287fc7bb36822308884efab24d60b2b3d5a2f5a489b2ec7e9ee0"
     end
     on_intel do
-      url "https://neyino.com/dl/0.3.5/neyino-darwin-x64"
-      sha256 "f68b32046d4c2daf37778fe3054defa02be682b11eec22c9bc7e457a0b70e7e2"
+      url "https://neyino.com/dl/0.7.0/neyino-darwin-x64"
+      sha256 "dfb2999e699cda6e6013407d26203cc2caba2983fcd1d2cbbdf26d3bc6c97672"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://neyino.com/dl/0.3.5/neyino-linux-arm64"
-      sha256 "b7eb5da3877695a94ee421b9b069be660d3eaa9d5d40824a38ed7025d1c60e52"
+      url "https://neyino.com/dl/0.7.0/neyino-linux-arm64"
+      sha256 "47b2e44b3d834aa83f7ec919394034207153766eeb2de2f8e0b3d473fd279644"
     end
     on_intel do
-      url "https://neyino.com/dl/0.3.5/neyino-linux-x64"
-      sha256 "4a7a50af92af1a639452a900af8536bcfe49db6de0e01ce5225dc10006c6fc29"
+      url "https://neyino.com/dl/0.7.0/neyino-linux-x64"
+      sha256 "e18e64ee1c3753454c61778c5acc795f1b0fb53ef19aa9c0d9eb06e43ea22b1f"
     end
   end
 
