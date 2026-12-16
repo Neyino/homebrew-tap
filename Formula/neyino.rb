@@ -8,22 +8,22 @@ class Neyino < Formula
   on_macos do
     on_arm do
       url "https://neyino.ai/dl/0.7.4/neyino-darwin-arm64"
-      sha256 "5f6c7d8e058bc6c664f7c5b227a65b427d5a82e895a8dceab7d3a2057852e485"
+      sha256 "b2c9cd154ff25e05491ae44d7f6459a05d251bf16ae9a00aa0e02227013b5658"
     end
     on_intel do
       url "https://neyino.ai/dl/0.7.4/neyino-darwin-x64"
-      sha256 "7da8e6c6b275c5a30048424bcf5aa93d17e54fb14ade423f3ae4f9bcf20c1031"
+      sha256 "d0d840bde033ce9abd80fed7531e5fa1797c38632a676f315da943554961c821"
     end
   end
 
   on_linux do
     on_arm do
       url "https://neyino.ai/dl/0.7.4/neyino-linux-arm64"
-      sha256 "75a1d8b4c878d3b1a28aee5e449e2531cf93738d4de947867b1806bb5df04013"
+      sha256 "191d14dea88edd510edf4cb8733753984c7883672a930b53eea8301de4024a77"
     end
     on_intel do
       url "https://neyino.ai/dl/0.7.4/neyino-linux-x64"
-      sha256 "4e527822797241659b34dd5eb1098e0bc36ed9aab8fd32e2ed64b3428b2c25fa"
+      sha256 "e4116eadc536dc3ea8f0178982383a4d11e5872d571fc5c2df7faa1ad9b39b8f"
     end
   end
 
